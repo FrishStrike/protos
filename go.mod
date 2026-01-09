@@ -1,4 +1,4 @@
-module protos
+module github.com/FrishStrike/protos
 
 go 1.25.0
 
